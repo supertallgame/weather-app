@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Live Weather</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <main class="wrap">
+        <header class="header">
+            <h1>Live Weather</h1>
+            <p class="muted">Search by city (e.g. “Amsterdam”) or coordinates (“52.37,4.90”).</p>
+        </header>
+
+        <section class="controls">
+            <input id="q" placeholder="City or lat,lon" autocomplete="off" />
+            <button id="btn">Get weather</button>
+            <button id="btnGeo" title="Use browser location">Use my location</button>
+        </section>
+
+        <p id="status" class="muted" hidden>Loading…</p>
+        <p id="error" class="error" aria-live="polite"></p>
+
+        <section id="result" class="card" hidden></section>
+
+        <footer class="footer muted">
+            <span>Data by WeatherAPI</span>
+        </footer>
+    </main>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
